@@ -1,0 +1,39 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Mouse",
+      "price": 26.99,
+      "category": "Electronics",
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "price": 79.99,
+      "category": "Electronics",
+      "inStock": true
+    },
+    {
+      "id": 3,
+      "name": "Running Shoes",
+      "price": 59.99,
+      "category": "Fashion",
+      "inStock": false
+    },
+    {
+      "id": 4,
+      "name": "Water Bottle",
+      "price": 12.5,
+      "category": "Accessories",
+      "inStock": true
+    },
+    {
+      "id": 5,
+      "name": "Backpack",
+      "price": 45.0,
+      "category": "Lifestyle",
+      "inStock": true
+    }
+  ]
+}
